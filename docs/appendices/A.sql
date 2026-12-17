@@ -1,5 +1,4 @@
 -- Приложение А. Структура базы данных
--- Выполнить первым в пустой базе PostgreSQL 17.
 
 BEGIN;
 SET LOCAL search_path = public;
