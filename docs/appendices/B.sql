@@ -1,5 +1,4 @@
 -- Приложение Б. Серверные функции и триггеры
--- Выполнить после A.sql в той же базе PostgreSQL 17.
 
 BEGIN;
 SET LOCAL search_path = public;
